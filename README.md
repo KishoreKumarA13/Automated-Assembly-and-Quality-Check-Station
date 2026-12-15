@@ -1,14 +1,16 @@
 # Automated Assembly and Quality Check Station
 
-**Industrial automation and quality inspection simulation using Factory I/O and Control I/O.**
+**Industrial automation and quality inspection simulation using Factory I/O and Control I/O**
 
-> **Project status:** The repository currently contains documentation and screenshots. The native Factory I/O scene and Control I/O logic files are not included, so the simulation cannot be independently opened or verified from this repository yet.
-
-**Project period:** Add the project date and course/semester here.
+**Course:** Industrial Automation Systems (EI23604)  
+**Department:** Instrumentation Engineering, MIT Campus, Anna University  
+**Project period:** March 2026 (based on the project screenshot dates)
 
 ## Overview
 
-This project documents a simulated assembly and inspection workflow. The described sequence detects a base part and lid, positions them for assembly, presses the lid, checks alignment, and routes the result to an accept or reject path. Production counting and safety interlocks are described in the project materials; their behavior has not been independently verified from the files currently published here.
+This project presents a simulated assembly and quality inspection workflow. A base part and lid are detected and positioned, the assembly actuator presses the lid, an alignment check determines whether the part follows the accept or reject route, and counters track production.
+
+The published materials describe the intended sequence and system I/O. The repository currently provides screenshots and a report; it does not contain the native Factory I/O scene or Control I/O logic project. As a result, the simulation cannot be reproduced from the published files alone.
 
 ## Sequence of operation
 
@@ -19,9 +21,7 @@ This project documents a simulated assembly and inspection workflow. The describ
 5. Check alignment and route the part to the accept or reject path.
 6. Track production counts and return the actuator for the next cycle.
 
-## I/O overview
-
-The README in the original project folder lists these signals. Device/tag mapping is not supplied in the repository, so exact Control I/O tag names and Factory I/O device names still need to be added from the actual project.
+## I/O summary
 
 | Type | Signal | Purpose |
 |---|---|---|
@@ -38,17 +38,12 @@ The README in the original project folder lists these signals. Device/tag mappin
 | Output | Exit conveyor motor | Moves finished parts |
 | Output | Running/fault lamps | Indicate operating/fault state |
 
-## Screenshots
+Exact Control I/O tag names and their mapping to Factory I/O devices are not documented in the files currently published.
 
-Images below are stored under the original project folder while the repository is being reorganized.
+## Project screenshots
 
 ### Factory I/O simulation
 ![Factory I/O simulation](Automated-Assembly-and-Quality-Check-Station/images/factory-io-simulation.png)
-
-### Control I/O logic
-![Control I/O logic](Automated-Assembly-and-Quality-Check-Station/images/control-io-logic.png)
-
-The published logic screenshot is too small to reliably read and includes a personal Windows path/taskbar. Replace it with a cropped, legible screenshot before treating it as a logic reference.
 
 ### Factory I/O and Control I/O integration
 ![Integration screenshot](Automated-Assembly-and-Quality-Check-Station/images/factory-io-control-io-integration.png)
@@ -56,41 +51,18 @@ The published logic screenshot is too small to reliably read and includes a pers
 ### Driver configuration
 ![Driver configuration](Automated-Assembly-and-Quality-Check-Station/images/driver-configuration.png)
 
-## Verification status
+The Control I/O logic is summarized as: **start/stop control → part detection and positioning → assembly actuation → alignment inspection → accept/reject routing → production counting**. A readable logic capture and a run video are not included in this publication.
 
-No native project files or test recording are currently available in the repository. The following checks should be run in the simulation and their observed results recorded before claiming successful verification.
+## Software and reproducibility
 
-| Test | Expected behavior | Result |
-|---|---|---|
-| Start | Station begins its sequence | Not verified |
-| Stop | Normal operation stops | Not verified |
-| Emergency stop | Motion/outputs enter the defined safe state | Not verified |
-| Reset | Fault state clears when reset conditions are met | Not verified |
-| Accept case | Aligned part follows the accept route | Not verified |
-| Reject case | Misaligned part follows the reject route | Not verified |
-| Counters | Processed/accepted/rejected totals update correctly | Not verified |
-
-## Software and run instructions
-
-The existing project materials identify Factory I/O and Control I/O, but do not state their versions or include runnable project files. Once the native files are uploaded, the intended workflow should be documented with verified versions and steps (open the scene, select the Control I/O driver, open the logic project, then run the simulation).
+The project materials identify Factory I/O and Control I/O, but do not give their versions. The native scene and logic project are not present, so the simulation cannot currently be opened and run from this repository. The project report is available at [docs/Project-Report.pdf](Automated-Assembly-and-Quality-Check-Station/docs/Project-Report.pdf).
 
 ## Limitations and future work
 
-- The simulation cannot be reproduced from the repository until the Factory I/O scene and Control I/O project are included.
-- The published I/O summary does not provide exact tag-to-device mappings.
-- The current documentation describes a single station workflow; robustness for repeated cycles, jams, sensor failures, and recovery needs documented tests.
-- Future work: publish the native scene and logic, add an HMI, measure cycle time, add timer-based fault detection, and consider implementing the sequence on a physical PLC (for example, CODESYS-compatible hardware).
-
-## Report and project files
-
-- [Project report (PDF)](Automated-Assembly-and-Quality-Check-Station/docs/Project-Report.pdf)
-- [Original project README](Automated-Assembly-and-Quality-Check-Station/README.md)
-- Native project files: not currently present; add the real Factory I/O scene and Control I/O logic project to make the simulation reproducible.
+- The published description uses two part/alignment checks and a fixed sequence; broader fault and recovery behavior is not documented here.
+- The exact tag-to-device mapping and native project files are not available in this repository.
+- Future work could add a human-machine interface, cycle-time analysis, timer-based fault detection, and implementation on a physical PLC.
 
 ## Team
 
-The original materials list Hemakanth M, Kishore Kumar, and Roshini. Add each contributor's full name, college/department, and specific contribution after confirming the details with the team.
-
----
-
-*README updated December 2026. Project period/course details and team contributions should reflect the original project records.*
+Project team listed in the submitted materials: Hemakanth M., Kishore Kumar, and Roshini. The project is from the Department of Instrumentation Engineering, MIT Campus, Anna University.
