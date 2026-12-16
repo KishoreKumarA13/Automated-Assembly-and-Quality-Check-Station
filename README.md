@@ -4,7 +4,7 @@
 
 **Course:** Industrial Automation Systems (EI23604)  
 **Department:** Instrumentation Engineering, MIT Campus, Anna University  
-**Project period:** March 2026 (based on the project screenshot dates)
+**Project period:** March 2026 
 
 ## Overview
 
