@@ -4,7 +4,7 @@
 
 **Course:** Industrial Automation Systems (EI23604)  
 **Department:** Instrumentation Engineering, MIT Campus, Anna University  
-**Project period:** March 2026 
+**Project period:** March 2026
 
 ## Overview
 
@@ -45,9 +45,6 @@ Exact Control I/O tag names and their mapping to Factory I/O devices are not doc
 ### Factory I/O simulation
 ![Factory I/O simulation](Automated-Assembly-and-Quality-Check-Station/images/factory-io-simulation.png)
 
-### Factory I/O and Control I/O integration
-![Integration screenshot](Automated-Assembly-and-Quality-Check-Station/images/factory-io-control-io-integration.png)
-
 ### Driver configuration
 ![Driver configuration](Automated-Assembly-and-Quality-Check-Station/images/driver-configuration.png)
 
@@ -55,7 +52,7 @@ The Control I/O logic is summarized as: **start/stop control → part detection 
 
 ## Software and reproducibility
 
-The project materials identify Factory I/O and Control I/O, but do not give their versions. The native scene and logic project are not present, so the simulation cannot currently be opened and run from this repository. The project report is available at [docs/Project-Report.pdf](Automated-Assembly-and-Quality-Check-Station/docs/Project-Report.pdf).
+The project materials identify Factory I/O and Control I/O, but do not give their versions. The native scene and logic project are not present, so the simulation cannot currently be opened and run from this repository. The project report is available at [Project-Report.pdf](Automated-Assembly-and-Quality-Check-Station/docs/Project-Report.pdf).
 
 ## Limitations and future work
 
