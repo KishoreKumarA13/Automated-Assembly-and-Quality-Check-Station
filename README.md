@@ -43,7 +43,7 @@ Exact Control I/O tag names and their mapping to Factory I/O devices are not doc
 ## Project screenshots
 
 ### Factory I/O simulation
-![Factory I/O simulation](Automated-Assembly-and-Quality-Check-Station/images/factory-io-simulation.png)
+![Factory I/O simulation](Automated-Assembly-and-Quality-Check-Station/blob/main/images/factory-io-simulation.png)
 
 ### Driver configuration
 ![Driver configuration](Automated-Assembly-and-Quality-Check-Station/images/driver-configuration.png)
